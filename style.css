@@ -243,6 +243,29 @@ nav ul li a:hover {
     box-shadow: 0 0 20px var(--secondary-color);
 }
 
+/* Adicione este código ao final do seu arquivo style.css */
+
+.language-switcher {
+    color: #fff;
+    cursor: pointer;
+    font-family: 'Roboto Mono', monospace;
+    margin-left: 20px;
+    font-size: 0.9rem;
+}
+
+.language-switcher span {
+    padding: 2px 5px;
+    border-radius: 3px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.language-switcher span.active {
+    background-color: #00ff41;
+    color: #111;
+    font-weight: bold;
+}
+
+
 /* Footer */
 footer {
     text-align: center;
